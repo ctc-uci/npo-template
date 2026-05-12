@@ -21,6 +21,9 @@ dist-ssr
 ## CDK output.
 cdk.out/
 
+## SST Ion build artifacts and platform types.
+.sst/
+
 ## Logs.
 logs
 *.log
